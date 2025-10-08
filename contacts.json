@@ -1,0 +1,7 @@
+{
+    "contacts": [
+        {"name": "Klee", "contact_no": "+6391234567890"},
+        {"name": "Bobs", "contact_no": "+6399876543210"},
+        {"name": "Charles", "contact_no": "+6391122334455"}
+    ]
+}
